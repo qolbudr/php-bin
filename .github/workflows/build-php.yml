@@ -161,7 +161,7 @@ jobs:
         if: matrix.os != 'windows-2022'
         run: |
           cd ../static-php-cli
-          ./bin/${{ env.SPC_BINARY }} build --build-micro "${{ env.PHP_EXTENSIONS }}" --debug
+          ./bin/${{ env.SPC_BINARY }} build --build-micro "${{ env.PHP_EXTENSIONS }}" --with-libs=nghttp2 --debug
           cd ../php-bin
 
       - name: Build PHP (Windows with custom icon)

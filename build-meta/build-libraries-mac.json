@@ -8,6 +8,7 @@
     "php",
     "bzip2",
     "openssl",
+    "nghttp2",
     "curl",
     "onig",
     "sqlite",

@@ -8,6 +8,7 @@
     "openssl",
     "libiconv",
     "libxml2",
+    "nghttp2",
     "curl",
     "onig",
     "sqlite",
